@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/eonsee/lodop">GitHub 仓库</a> ·
+  <a href="https://gitee/mayekun/lodop">Gitee 仓库</a> ·
   <a href="https://mayekun.com">在线站点</a> ·
   <a href="https://www.lodop.net">LODOP 官网</a>
 </p>
